@@ -1,0 +1,82 @@
+{
+  "name": "best_color_s1",
+  "protocol": 2,
+  "seed": 1,
+  "config": {
+    "note": "Chạy lại best_color với seed 1 để so độ ổn định với thu1.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "hsv_v": 0.4,
+      "hsv_s": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 79,
+  "labels": "c1a4e5a9c686",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 21,
+        "tp": 5,
+        "fp": 6,
+        "ap50": 32.3,
+        "recall": 23.8,
+        "precision": 45.5
+      },
+      "car": {
+        "support": 102,
+        "tp": 61,
+        "fp": 19,
+        "ap50": 68.0,
+        "recall": 59.8,
+        "precision": 76.2
+      },
+      "all": {
+        "support": 123,
+        "tp": 66,
+        "fp": 25,
+        "ap50": 50.1,
+        "recall": 53.7,
+        "precision": 72.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 1,
+        "ap50": 99.6,
+        "recall": 92.3,
+        "precision": 96.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 2,
+        "ap50": 99.8,
+        "recall": 95.8,
+        "precision": 95.8
+      }
+    }
+  }
+}

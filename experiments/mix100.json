@@ -1,0 +1,12 @@
+{
+  "note": "Giảm synth từ 200 xuống 100, tỉ lệ ảnh thật tăng từ 13% lên 23% nhưng ít cảnh mô phỏng hơn; dự đoán AP50 thật giảm nhẹ so với thu1, vẫn cao hơn real_only.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

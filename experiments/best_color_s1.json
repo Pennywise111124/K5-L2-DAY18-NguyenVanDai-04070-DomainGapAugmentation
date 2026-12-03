@@ -1,0 +1,15 @@
+{
+  "note": "Chạy lại best_color với seed 1 để so độ ổn định với thu1.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "hsv_v": 0.4,
+    "hsv_s": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,14 @@
+{
+  "note": "Thêm lật ngang vào thu1 để tăng đa dạng hướng nhìn; dự đoán AP50 thật tăng nhẹ.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

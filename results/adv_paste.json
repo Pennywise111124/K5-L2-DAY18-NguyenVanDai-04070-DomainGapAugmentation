@@ -1,0 +1,85 @@
+{
+  "name": "adv_paste",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Tạo bản sao ảnh thật có dán thêm ô tô nhỏ so với aug_flip; dự đoán AP50 car tăng.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "real",
+      "paste_car": 3
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 30
+  },
+  "device": "0",
+  "train_seconds": 79,
+  "labels": "c1a4e5a9c686",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 21,
+        "tp": 7,
+        "fp": 11,
+        "ap50": 31.4,
+        "recall": 33.3,
+        "precision": 38.9
+      },
+      "car": {
+        "support": 102,
+        "tp": 67,
+        "fp": 17,
+        "ap50": 72.3,
+        "recall": 65.7,
+        "precision": 79.8
+      },
+      "all": {
+        "support": 123,
+        "tp": 74,
+        "fp": 28,
+        "ap50": 51.8,
+        "recall": 60.2,
+        "precision": 72.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.7,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}

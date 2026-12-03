@@ -1,0 +1,18 @@
+{
+  "note": "Tạo bản sao ảnh thật có dán thêm ô tô nhỏ so với aug_flip; dự đoán AP50 car tăng.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_car": 3
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

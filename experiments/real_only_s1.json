@@ -1,0 +1,12 @@
+{
+  "note": "Chạy lại real_only với seed 1 để xem độ dao động của mốc so sánh.",
+  "real": 1,
+  "synth": {
+    "count": 0
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

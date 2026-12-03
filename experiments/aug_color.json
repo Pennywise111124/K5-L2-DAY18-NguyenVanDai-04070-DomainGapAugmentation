@@ -1,0 +1,16 @@
+{
+  "note": "Thêm đổi độ sáng và bão hòa so với aug_flip để bớt lệch màu synth và thật; dự đoán AP50 thật tăng.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_v": 0.4,
+    "hsv_s": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

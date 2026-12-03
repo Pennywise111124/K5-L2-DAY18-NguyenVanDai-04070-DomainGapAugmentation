@@ -1,0 +1,81 @@
+{
+  "name": "mix100_day",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Chỉ lấy 100 ảnh synth ban ngày, không mưa để gần điều kiện ảnh thật hơn; dự đoán AP50 thật tăng nhẹ so với mix100.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "night": 0,
+      "rain": 0
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 81,
+  "labels": "c1a4e5a9c686",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 21,
+        "tp": 7,
+        "fp": 7,
+        "ap50": 28.0,
+        "recall": 33.3,
+        "precision": 50.0
+      },
+      "car": {
+        "support": 102,
+        "tp": 65,
+        "fp": 16,
+        "ap50": 65.8,
+        "recall": 63.7,
+        "precision": 80.2
+      },
+      "all": {
+        "support": 123,
+        "tp": 72,
+        "fp": 23,
+        "ap50": 46.9,
+        "recall": 58.5,
+        "precision": 75.8
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.2,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 99.6,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}

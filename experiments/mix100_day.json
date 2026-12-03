@@ -1,0 +1,14 @@
+{
+  "note": "Chỉ lấy 100 ảnh synth ban ngày, không mưa để gần điều kiện ảnh thật hơn; dự đoán AP50 thật tăng nhẹ so với mix100.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "rain": 0
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

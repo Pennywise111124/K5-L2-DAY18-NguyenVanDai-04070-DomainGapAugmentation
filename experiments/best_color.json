@@ -1,0 +1,15 @@
+{
+  "note": "Giữ đổi màu nhưng bỏ lật ngang vì aug_flip thấp hơn thu1; dự đoán AP50 thật ngang hoặc hơn thu1.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "hsv_v": 0.4,
+    "hsv_s": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

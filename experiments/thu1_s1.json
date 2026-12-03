@@ -1,0 +1,12 @@
+{
+  "note": "Chạy lại thu1 với seed 1 để xem mức cải thiện có lặp lại không.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
